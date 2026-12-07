@@ -4,6 +4,11 @@
 
 # Winvestour Desktop
 
+> [!IMPORTANT]
+> **This app has been discontinued and is no longer maintained.** Winvestour now ships four focused apps instead of one all-in-one app; one Winvestour account works across all of them:
+> [Wommerce](https://github.com/Winvestour/wommerce) · [Wocial](https://github.com/Winvestour/wocial) · [Winfluencers](https://github.com/Winvestour/winfluencers) · [Wellers](https://github.com/Winvestour/wellers).
+> Existing releases stay available below for reference. Everything still works in the browser at [www.winvestour.com](https://www.winvestour.com).
+
 The native desktop shell for [Winvestour](https://www.winvestour.com/winvestour) — your whole business in one free app: online store (Wommerce), social media automation (Wocial), influencer (Winfluencers) and reseller (Wellers) programs under one account. Built with [Tauri v2](https://tauri.app): a small, native window (~2 MB) that opens the live Winvestour web app.
 
 **Download the latest release:** see the [Releases](https://github.com/Winvestour/winvestour/releases) page for Windows and Linux builds.
@@ -123,7 +128,7 @@ Creating an account and using the app is free. You only pay for the paid service
 
 [Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
 
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [LinkedIn](https://www.linkedin.com/in/winvestour-llc-940a6641b/) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
+[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
 
 </div>
 
